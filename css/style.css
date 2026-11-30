@@ -167,6 +167,35 @@ img {
     color: #fff;
 }
 
+.nav-auth-wrapper {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.user-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--text);
+    white-space: nowrap;
+    margin-right: 4px;
+}
+
+.navbar-admin .user-badge,
+.navbar-admin .user-badge span,
+.navbar-admin .user-badge i {
+    color: #ffffff !important;
+}
+
 /* ---------- Hero ---------- */
 .hero {
     background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
